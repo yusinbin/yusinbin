@@ -1,4 +1,4 @@
-# 안녕하세요, 빈유신입니다 👋
+# 안녕하세요, 빈유신입니다 
 
 컴퓨터인공지능학부 학생입니다. 팀 프로젝트에서 **검토 업무 규칙과 기록**을 설계·구현하고, 테스트로 검증하는 일을 주로 맡았습니다.
 
@@ -23,3 +23,19 @@
 | AI | 심장 영역 자동 분할(ONNX), Dice·IoU 성능 검증, LLM 참고 코멘트 |
 | 검토 업무 | 역할별 권한(관리·검토·등록), 케이스 배정, 검토 메모, 상태 이력, 요약 리포트 |
 | 배포 | JCloud 서버, systemd 서비스, Firebase 로그인 |
+
+### 나의 역할과 기여 
+팀에서 **검토 업무**를 맡아, "누가 어떤 케이스를 맡아 무엇을 보고 어떻게 판단했는지"가 기록으로 남도록 만들었습니다.
+
+| 기능 | 내가 한 일 | PR |
+|---|---|---|
+| 검토 상태 전이·권한 | 접수 → 배정 → 검토 중 → 완료, 재검토 요청 흐름과 역할별 권한 규칙 (테스트 15개) | [#3](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/3) |
+| 검토 메모 | 담당자만 작성, 수정 이력 보존, 메모에 당시 보던 영상·처리 방법·설정값 자동 기록 (테스트 21개) | [#20](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/20), [#21](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/21) |
+| 검토 화면·요약 리포트 | 검토 패널, 첫 메모 저장 시 자동 검토 시작, 리포트 내려받기, 저장 직전 서버 역할 재확인 | [#37](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/37) |
+| 로컬 테스트 도구 | Firebase 키 없이 역할별 화면을 확인하는 실행 도구 | [#38](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/38) |
+| 사용자 역할 관리 | 계정 목록과 역할을 합쳐 보여 주고, 관리자가 역할 지정 (자기 변경 금지) | [#44](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/44) |
+| AI 분할 결과 판정 | 검토자가 AI 결과를 승인·수정 필요·거절로 판정, 이유 필수, Dice와 함께 기록 | [#62](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/pull/62) |
+
+- **코드 리뷰:** 팀원 PR #42(Firestore 전환), #49(역할별 접근 범위), #35(케이스 등록) 리뷰·승인
+- **검증:** pytest 단위 테스트 + Streamlit AppTest 통합 테스트로 역할·상태 규칙 검증
+- **문제 해결 기록:** [로컬 테스트 도구 화면 폭 오류](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/commit/073936eaced064352c0a2b118404b0efca8f0d4b), [AI 판정 칸이 사라지는 오류](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/commit/cbd386c43958a500f741acced072f872578f9e6f)
