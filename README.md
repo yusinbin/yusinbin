@@ -39,3 +39,16 @@
 - **코드 리뷰:** 팀원 PR #42(Firestore 전환), #49(역할별 접근 범위), #35(케이스 등록) 리뷰·승인
 - **검증:** pytest 단위 테스트 + Streamlit AppTest 통합 테스트로 역할·상태 규칙 검증
 - **문제 해결 기록:** [로컬 테스트 도구 화면 폭 오류](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/commit/073936eaced064352c0a2b118404b0efca8f0d4b), [AI 판정 칸이 사라지는 오류](https://github.com/PraiseChanKim/sunnybrook-cardiac-data/commit/cbd386c43958a500f741acced072f872578f9e6f)
+###  실행 화면
+| 영상 분석 중 메모 작성 | 검토하기 (메모·AI 판정·이력·리포트) |
+|---|---|
+| ![메모 작성](memo_input.jpg) | ![검토 기록](review_record.jpg) |
+
+###  실행 방법
+```bash
+git clone https://github.com/PraiseChanKim/sunnybrook-cardiac-data.git
+cd sunnybrook-cardiac-data
+pip install -r requirements.txt
+streamlit run app.py
+```
+※ Firebase 설정 파일(`.streamlit/secrets.toml`)과 데이터셋은 저장소에 포함되지 않습니다. 배포 사이트에서 바로 확인할 수 있습니다.
